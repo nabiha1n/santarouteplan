@@ -34,6 +34,8 @@
                 string[] lineDataSplit = line.Split(',');
                 if (lineDataSplit[4] =="Nice")
                 { 
+
+
                  
                     
                 }
